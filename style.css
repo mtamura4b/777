@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "メイリオ", sans-serif;
+  background-color: #fdebd3;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.header {
+  background: #fdebd3;
+  padding: 20px 0;
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #4a6b4a;
+  font-size: 24px;
+}
+
+.nav a {
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.btn {
+  background: #4a6b4a;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.hero {
+  background: url("images/hero.jpg") center / cover no-repeat;
+  height: 420px;
+  position: relative;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.recommend {
+  max-width: 1100px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.recommend-list {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.item {
+  width: 30%;
+}
+
+.item img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.about {
+  max-width: 1100px;
+  margin: 60px auto;
+  display: flex;
+  gap: 40px;
+}
+
+.about-text {
+  width: 50%;
+}
+
+.about-images {
+  width: 50%;
+  display: flex;
+  gap: 20px;
+}
+
+.about-images img {
+  width: 100%;
+}
+
+.info {
+  max-width: 1100px;
+  margin: 60px auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #eee;
+}
